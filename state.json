@@ -4,8 +4,8 @@
       "armed": false,
       "fired_count": 3,
       "last_fired": "2026-11-12T17:18:53+00:00",
-      "last_price": 3800.8,
-      "last_seen": "2026-12-09T13:36:24+00:00"
+      "last_price": 3810.8,
+      "last_seen": "2026-12-10T04:32:40+00:00"
     }
   },
   "heartbeat": "2026-12-01T04:50:48+00:00"
